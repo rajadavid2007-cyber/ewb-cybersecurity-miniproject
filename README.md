@@ -1,4 +1,4 @@
-# EWB Cybersecurity Mini Project — Metasploitable 2 Security Assessment
+﻿# EWB Cybersecurity Mini Project — Metasploitable 2 Security Assessment
 
 **Student:** Rajapandi D (Batch 4)  
 **Trainer:** Bhanu Prakash (EWB Courses)  
@@ -9,7 +9,7 @@
 Passive reconnaissance, host discovery, service enumeration, script-based vulnerability analysis, and risk rating for an isolated Metasploitable 2 lab target, including documentation of NSE false negatives (`ftp_vuln.txt`, `smb_vuln.txt`) and remediation priorities.
 
 ## Report & Evidence Files
-- **Report:** [EWB Cybersecurity Mini Project Report .pdf](miniproject/EWB%20Cybersecurity%20Mini%20Project%20Report%20.pdf)
+- **Report:** [Rajapandi_D_Security_Assessment_Report.pdf](miniproject/Rajapandi_D_Security_Assessment_Report.pdf)
 - **Screenshots (`miniproject/`):** `S1.png`–`S6.png`
 - **Recon & Discovery Logs:** `whois.txt`, `dns_records.txt`, `hosts.txt`
 - **Port & Service Scans:** `quick.txt`, `allports.txt`, `ver.txt`, `scripts.txt`
